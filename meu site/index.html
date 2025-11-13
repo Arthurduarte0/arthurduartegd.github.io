@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <title>Arthur</title>
+</head>
+<body>
+    <div class="container">
+        <nav>
+            <ul>
+                <li><a href="index.html">Sobre mim</a></li>
+                <li><a href="project.html">Projetos</a></li>
+                <li><a href="contact.html">Contato</a></li>
+            </ul>
+        </nav>
+
+        <header>
+            <div class="center">
+                <img src="./img/foto.jpg" alt="Foto do Arthur">
+            </div>
+            <h1>Arthur Duarte</h1>
+            <h2>Desenvolvedor de Software</h2>
+            <h2>Desenvolvedor Web </h2>
+        </header>
+
+        <!-- 🎵 Mini Playlist -->
+        <section class="playlist">
+            <h2>🎧 Mini Playlist</h2>
+            <div class="musica" onclick="tocar('certo.mp3')">CERTO</div>
+            <div class="musica" onclick="tocar('veterano.mp3')">VETERANO</div>
+            <div class="musica" onclick="tocar('dailu.mp3')">DAILY</div>
+            <div class="musica" onclick="tocar('fazassim.mp3')">FAZASSIM</div>
+            <div class="musica" onclick="tocar('bandido.mp3')">BANDIDO</div>
+            <div class="musica" onclick="tocar('parati.mp3')">PARATI</div>
+            <div class="musica" onclick="tocar('mentira.mp3')">MENTIRA</div>
+            <audio id="player" controls></audio>
+        </section>
+
+        <footer>
+            <a href="https://www.instagram.com/arthurdz0/" target="_blank" rel="noopener noreferrer">
+                <img src="./img/insta.jpg" alt="Instagram">
+            </a>
+        </footer>
+    </div>
+
+    <script>
+        function tocar(arquivo) {
+            const audio = document.getElementById('player');
+            audio.src = arquivo;
+            audio.play();
+        }
+    </script>
+   
+</body>
+</html>

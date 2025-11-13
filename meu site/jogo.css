@@ -1,0 +1,44 @@
+body {
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: white;
+}
+
+.game {
+  position: relative;
+  width: 420px;
+  height: 420px;
+  background: #000;
+  display: grid;
+  grid-template-columns: repeat(21, 20px);
+  grid-template-rows: repeat(21, 20px);
+  border: 3px solid #00f;
+}
+
+.wall {
+  background: #0033cc;
+}
+
+.dot {
+  background: yellow;
+  border-radius: 50%;
+  width: 6px;
+  height: 6px;
+  margin: auto;
+}
+
+.pacman {
+  background: yellow;
+  border-radius: 50%;
+  transition: all 0.1s;
+}
+
+.ghost {
+  background: red;
+  border-radius: 50%;
+}
